@@ -1,0 +1,31 @@
+# --- Python Internals ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+*.swp
+
+# --- SentinelLog Output ---
+# Don't commit the reports generated during runs
+reports/*.txt
+reports/*.json
+
+# --- Logs ---
+# Ignore actual log files generated or rotated during runtime
+logs/*.log
+logs/*.gz
+
+# ...BUT keep the sample log so the repo works out-of-the-box
+!logs/system.log
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db

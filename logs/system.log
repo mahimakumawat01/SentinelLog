@@ -1,0 +1,17 @@
+Jan 10 14:30:00 server sshd[1234]: Failed password for invalid user admin from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:05 server sshd[1234]: Failed password for invalid user root from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:10 server sshd[1234]: Failed password for invalid user test from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:15 server sshd[1234]: Failed password for invalid user user from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:20 server sshd[1234]: Failed password for invalid user guest from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:25 server sshd[1234]: Failed password for invalid user nobody from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:30 server sshd[1234]: Failed password for root from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:35 server sshd[1234]: Failed password for admin from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:40 server sshd[1234]: Failed password for root from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:45 server sshd[1234]: Failed password for admin from 192.168.1.10 port 22 ssh2
+Jan 10 14:30:50 server sshd[1234]: Failed password for root from 192.168.1.10 port 22 ssh2
+Jan 10 14:31:00 server sshd[1234]: Failed password for root from 192.168.1.5 port 22 ssh2
+Jan 10 14:31:05 server sshd[1234]: Failed password for admin from 192.168.1.5 port 22 ssh2
+Jan 10 14:31:10 server sshd[1234]: Failed password for root from 192.168.1.5 port 22 ssh2
+Jan 10 14:31:15 server sshd[1234]: Failed password for admin from 192.168.1.5 port 22 ssh2
+Jan 10 14:31:20 server sshd[1234]: Failed password for root from 192.168.1.5 port 22 ssh2
+Jan 10 14:32:00 server sudo: user1 : user NOT in sudoers ; TTY=pts/0 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/su

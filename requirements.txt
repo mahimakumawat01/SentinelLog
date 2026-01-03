@@ -1,0 +1,12 @@
+# SentinelLog Dependencies
+# ========================
+# This project is built using the Python Standard Library.
+# No external pip packages are required for the core functionality.
+
+# Runtime Requirement:
+# Python >= 3.8
+
+# Development Dependencies (Optional):
+# black         # For code formatting
+# pylint        # For static analysis
+# pytest        # For advanced testing
